@@ -1,0 +1,6 @@
+{
+  "name": "Hearth",
+  "description": "A quiet, empathetic companion space where you can talk as yourself with a caring sister, brother, mother, father, or close friend whenever you feel lonely or weighed down.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
